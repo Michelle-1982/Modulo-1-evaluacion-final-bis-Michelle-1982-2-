@@ -1,0 +1,15 @@
+@use './variables' as vars;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: vars.$font-main;
+  color: vars.$color-text;
+  background-color: vars.$color-white;
+}

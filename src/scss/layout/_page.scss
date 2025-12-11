@@ -1,0 +1,27 @@
+@use '../core/variables' as vars;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.page__main {
+  flex: 1;
+  width: 100%;
+  padding: 0;
+  margin-top: 112px;     // altura del header en mobile
+}
+
+@media (min-width: vars.$breakpoint-tablet) {
+  .page__main {
+    margin-top: 120px;
+  }
+}
+
+@media (min-width: vars.$breakpoint-desktop) {
+  .page__main {
+    margin-top: 130px;
+  }
+}
